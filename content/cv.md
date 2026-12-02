@@ -35,7 +35,7 @@ Contributed to CiteVQA, a trustworthy document multimodal benchmark jointly eval
 **AIGC Algorithm Research Intern** · *2026.06 — 2026.09*
 
 - **Responsibilities:** Conducted attention profiling, memory-sensitive layer identification, and Memory Router analysis; led long-video consistency evaluation; contributed to the CHPM training mechanism; and validated cross-backbone transfer of the Memory Router on LongLive and Self-Forcing.
-- **Publication:** LayerRecall | AAAI 2027 · Under review · Co-first author.
+- **Publication:** LayerRecall | ICML 2027 · Under review · Co-first author.
 
 Addressed long-horizon consistency degradation caused by limited KV cache in autoregressive video generation. Contributed to a State-Conditioned Memory Router that retrieves historical K/V based on the current generation state and selectively injects them into memory-sensitive layers. Combined this with Cross-Horizon Prediction Matching (CHPM), using long-context references for prediction-space supervision of the limited-memory router. Across 100 multi-shot prompts, achieved the best MemoBench / MovieBench Overall scores of 0.548 / 0.579 while maintaining a VBench-Long score of 0.978.
 

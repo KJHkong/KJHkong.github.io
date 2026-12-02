@@ -21,12 +21,12 @@
 
 | 论文 | 本次确认的内容 | 原文来源 |
 | --- | --- | --- |
-| LayerRecall | 完整标题与 5 位作者；Jiahao Kong 为第二作者，Ruijie Quan 带 *；AAAI 2027；录用消息由用户提供；摘要首句已核对 | [arXiv](https://arxiv.org/abs/2608.28460) |
+| LayerRecall | 完整标题与 5 位作者；Jiahao Kong 为第二作者，Ruijie Quan 带 *；ICML 2027；venue 按用户 2026-12-02 指示更新，其他资料不变；摘要首句已核对 | [arXiv](https://arxiv.org/abs/2608.28460) |
 | GSA-YOLO | 完整标题；按用户最新更正为 Jiahao Kong、Chengyou Wang*；Scientific Reports 16, 25404 (2026)；DOI；官方 PDF 摘要首句 | 最新作者更正来自用户；期刊与摘要来源：[DOI](https://doi.org/10.1038/s41598-026-55599-2)、[出版社 PDF](https://www.nature.com/articles/s41598-026-55599-2.pdf)、[PMC 正式全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13473521/) |
 | CiteVQA | 完整标题与 12 位作者；Jiahao Kong 为第五作者；Conghui He* 按用户更新标为通讯作者；采用 ICLR 2027；摘要首句已核对；BibTeX 仍保留在审状态 | [arXiv](https://arxiv.org/abs/2605.12882)，通讯作者标记来自用户 |
 | TailProp | Jiahao Kong、Zihan Li；展示为 CVPR 2027，预印本引用为 2026；完整摘要与首句来自 arXiv；不加入首页精选 | [arXiv](https://arxiv.org/abs/2609.11081) |
 
-会议全称来源：[AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)、[ICLR 2027](https://iclr.cc/Conferences/2027)。
+会议全称来源：[ICML 2027](https://icml.cc/Conferences/2027)、[ICLR 2027](https://iclr.cc/Conferences/2027)。
 
 GSA-YOLO 官方 PDF 已下载至被 Git 忽略的 .qa/gsa-yolo-publisher.pdf，并用 pdfminer 提取首页，核对摘要开头；不是参考稿 PDF。发表日期为 2026-06-04，接收日期为 2026-05-26，与 2026-05 的接收动态对应。
 

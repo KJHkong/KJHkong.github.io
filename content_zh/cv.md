@@ -35,7 +35,7 @@
 **AIGC 算法科研实习生** · *2026.06 — 2026.09*
 
 - **个人职责**：负责 Attention Profiling、记忆敏感层定位与 Memory Router 路由分析，主导长视频一致性评测，参与 CHPM 训练机制设计，并验证 Memory Router 在 LongLive / Self-Forcing 等基座上的跨骨干可迁移性。
-- **产出论文**：LayerRecall | AAAI 2027 · 在审 · 共同第一作者。
+- **产出论文**：LayerRecall | ICML 2027 · 在审 · 共同第一作者。
 
 面向自回归长视频生成中有限 KV Cache 导致的长程一致性退化，参与提出 State-Conditioned Memory Router，根据当前生成状态检索历史 K/V，并仅向记忆敏感层选择性注入；结合 Cross-Horizon Prediction Matching（CHPM），利用长上下文参考对有限记忆路由器进行预测空间监督。方法在 100 个 multi-shot prompts 上取得 MemoBench / MovieBench Overall 0.548 / 0.579，均为最佳结果，同时保持 VBench-Long 0.978。
 
